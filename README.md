@@ -159,7 +159,7 @@ pip install -r requirements.txt
 
 Open `notebook/task3_tidy_data.ipynb` in VS Code and select **Run All**.
 
-Select the .venv(3.13.9)(Python 3.13.9).venv/Scripts/python.exe kernel.
+Select Python Environments and then select **.venv(3.13.9)(Python 3.13.9).venv/Scripts/python.exe** kernel.
 
 All the notebook cells will be executed sequentially.
 
