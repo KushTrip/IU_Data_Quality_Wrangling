@@ -1,11 +1,5 @@
 # Used-Car Data Quality & Wrangling Pipeline (DLBDSDQDW01)
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Wrangling-150458?logo=pandas&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Imputation%20%26%20CV-F7931E?logo=scikit-learn&logoColor=white)
-![Apache Parquet](https://img.shields.io/badge/PyArrow-Apache%20Parquet-50ABF1)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)
-
 An end-to-end Python data quality auditing, structuring, cleansing, enrichment, and validation workflow applied to a noisy real-world Indian used-car marketplace dataset (`Car details v3.csv`, 8,128 rows × 13 columns).
 
 Built for the **IU International University of Applied Sciences** module **DLBDSDQDW01 – Data Quality and Data Wrangling (Task 3: Tidy Up Your Data)**, following Rattenbury et al.'s (2017) **Raw → Refined → Production** workflow and Wickham's (2014) **Tidy Data** principles.
@@ -27,6 +21,8 @@ Built for the **IU International University of Applied Sciences** module **DLBDS
 ```text
 .
 ├── data/
+│   ├── processed/                      # The tidy dataset will be saved in this folder
+│       └── temp/                       # A temporary file to support the folder
 │   └── raw/
 │       └── Car details v3.csv          # Untouched raw Kaggle dataset (8,128 rows × 13 cols)
 │
@@ -44,8 +40,6 @@ Built for the **IU International University of Applied Sciences** module **DLBDS
 ├── gitignore                           # Lists local, cache, and secret files that shouldn't be committed to Git.
 └── README.md                           # Project documentation
 ```
-
-**Note on Fresh Outputs:** The `data/processed/` directory is intentionally omitted from version control. Running `notebook/task3_tidy_data.ipynb` generates fresh `cars_tidy.csv` and `cars_tidy.parquet` files automatically without modifying the archived reference outputs in `old_results/`.
 
 ---
 
