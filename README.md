@@ -176,5 +176,5 @@ Fresh figures will be saved inside `notebook/` without modifying the archived re
 
 ## Author
 
-**[Kush Tripathi]**  
+**Kush Tripathi**  
 B.Sc. Data Science — IU International University of Applied Sciences
